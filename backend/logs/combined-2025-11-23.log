@@ -1,0 +1,6 @@
+{"level":"info","message":"Server running in development mode on port 5000","service":"car-lease-ai-backend","timestamp":"2025-11-23 13:58:41"}
+{"level":"info","message":"API Documentation: http://localhost:5000/api-docs","service":"car-lease-ai-backend","timestamp":"2025-11-23 13:58:41"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"car-lease-ai-backend","timestamp":"2025-11-23 13:58:41"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"car-lease-ai-backend","timestamp":"2025-11-23 14:10:25"}
+{"level":"info","message":"API Documentation: http://localhost:5000/api-docs","service":"car-lease-ai-backend","timestamp":"2025-11-23 14:10:25"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"car-lease-ai-backend","timestamp":"2025-11-23 14:10:25"}

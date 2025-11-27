@@ -1,0 +1,21 @@
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:33:45"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:33:45"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:33:45"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:33:45"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:33:45"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:37:51"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:37:51"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:37:51"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:37:51"}
+{"level":"error","message":"CSV file not found at path: D:\\used_cars_dataset_v2.csv","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:37:51"}
+{"level":"info","message":"Successfully loaded 0 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:38:52"}
+{"level":"info","message":"Successfully loaded 0 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:38:52"}
+{"level":"info","message":"Successfully loaded 0 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:38:52"}
+{"level":"info","message":"Successfully loaded 0 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:38:52"}
+{"level":"info","message":"Successfully loaded 0 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:38:52"}
+{"level":"info","message":"Successfully loaded 14993 car records from CSV.","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:40:06"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:41:46"}
+{"level":"info","message":"API Documentation: http://localhost:5000/api-docs","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:41:46"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:41:46"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:59:41"}
+{"level":"info","message":"User created successfully: admin@example.com / password123","service":"car-lease-ai-backend","timestamp":"2025-11-26 00:59:41"}
